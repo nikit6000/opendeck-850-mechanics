@@ -2,7 +2,7 @@ ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('STEP AP203'),
     '1');
-FILE_NAME('wiveshare-9-touch-b',
+FILE_NAME('waveshare-9-touch-b',
     '',
     ('UNSPECIFIED'),
     ('UNSPECIFIED'),

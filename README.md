@@ -33,7 +33,7 @@ rotary encoder. The parts in this repo are the mechanical side of that mod.
 | `display-housing/` | `850x-lcd-top-15-deg` | Upper half of the 15° display housing. |
 | `display-housing/` | `850x-lcd-bottom-15-deg` | Lower half of the 15° display housing. |
 | `ai-generated/browser-housing/` | `850x-browser-housing` | Experimental, AI-generated browse-encoder housing concept. |
-| `third-party/` | `wiveshare-9-touch-b`, `YSD5019`, `DSG1079` | Reference models of the mounted electronics (see note below). |
+| `third-party/` | `waveshare-9-touch-b`, `YSD5019`, `DSG1079` | Reference models of the mounted electronics (see note below). |
 
 ## File formats
 
